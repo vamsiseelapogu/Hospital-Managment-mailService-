@@ -14,11 +14,13 @@ public class MyEmailService {
 	    private String fromEmail;
 	    
 	    public void sendAppointmentDeniedEmail(String toEmail, String patientName, String doctorName) {
-	        String subject = "Appointment Denied";
+	        String subject = "Mail Recieved";
+	        
 	        String body = "Dear " + patientName + ",\n\n" +
-	                      "We regret to inform you that your appointment has been denied by Dr. " + doctorName + ".\n" +
-	                      "Please contact the hospital or book a new appointment.\n\n" +
-	                      "Regards,\nHospital Team";
+                    "We regret to inform you that your appointment has been denied by Dr. " + doctorName + ".\n" +
+                    "Please contact the hospital or book a new appointment.\n\n" +
+                    "Regards,\nHospital Team";
+	        
 	        System.out.println(fromEmail);
 	        System.out.println(toEmail);
 	        System.out.println(patientName);
